@@ -37,6 +37,6 @@ tail -n +2 "$CSV" | while IFS=',' read -ra row; do
   # skip empty lines
   [[ -z "$track_name" || -z "$artist_name" ]] && continue
 
-  echo "Downloading: $track_name by $artist_name"
-  echo yt-dlp -x --audio-format mp3 "ytsearch1:$track_name by $artist_name"
+  echo "Downloading: \"$track_name\" by \"$artist_name\""
+  yt-dlp -x --audio-format mp3 "ytsearch1:$track_name by $artist_name"
 done
