@@ -23,3 +23,5 @@ brew install yt-dlp
 ## CSV Format
 
 See example.csv
+
+**Tip:** You can export Spotify playlists to CSV format using https://exportify.net/
